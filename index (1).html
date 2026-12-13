@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruaka Auto Garage &amp; Wash Centre – Open 24 hours, Ruaka</title>
+<meta name="claude:search" content="Website for Ruaka Auto Garage &amp; Wash Centre, a garage and car wash in Ruaka near Nairobi, open 24 hours every day. Visitors can see prices, book a slot through a WhatsApp message, get M-Pesa payment steps, call or get directions. The owner has an admin panel to change prices, notices, WhatsApp and M-Pesa details. Dark navy and amber look.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔧</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF1F4; --surface:#FFFFFF; --ink:#101B2D; --muted:#4A5568; --accent:#F0A202; --accent-ink:#101B2D; --line:#CBD3DC; --hero:#101B2D; --hero-ink:#F4F6F8; --wa:#0B6E5F;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1220;--surface:#142036;--ink:#F4F6F8;--muted:#AAB4C3;--line:#2B3A55;--hero:#070C16;}}
+:root[data-theme="dark"]{--bg:#0B1220;--surface:#142036;--ink:#F4F6F8;--muted:#AAB4C3;--line:#2B3A55;--hero:#070C16;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+#notice{background:var(--accent);color:var(--accent-ink);font-weight:700;text-align:center;padding:.6rem 1rem}
+.hero{background:var(--hero);color:var(--hero-ink);padding:3.5rem 0 3rem}
+.hero h1{margin:0 0 .25rem;font-weight:900;font-stretch:80%;font-size:clamp(2.4rem,8vw,5rem);line-height:1;letter-spacing:-.01em}
+.hero .sub{margin:0 0 2rem;font-size:1.2rem;color:#C7D0DC;max-width:34rem}
+.open{display:inline-flex;align-items:center;gap:.6rem;margin:0 0 1.5rem;font-weight:700}
+.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 .8rem rgba(240,162,2,0)}0%{box-shadow:0 0 0 0 rgba(240,162,2,.7)}100%{box-shadow:0 0 0 0 rgba(240,162,2,0)}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}html{scroll-behavior:auto}}
+.strip{display:grid;grid-template-columns:repeat(24,1fr);gap:3px;margin:0 0 .5rem}
+.strip span{height:3.2rem;background:var(--accent);border-radius:2px}
+.strip span.now{outline:3px solid #fff;outline-offset:2px;position:relative;z-index:1}
+.ticks{display:flex;justify-content:space-between;font-size:.85rem;color:#AAB4C3;margin:0 0 2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.9rem 1.4rem;font:inherit;font-weight:800;text-decoration:none;border-radius:6px;border:2px solid var(--accent);cursor:pointer;text-align:center}
+.btn.p{background:var(--accent);color:var(--accent-ink)}
+.btn.s{background:transparent;color:var(--hero-ink)}
+.btn.w{background:var(--wa);border-color:var(--wa);color:#fff}
+section{padding:2.5rem 0}
+h2{margin:0 0 1rem;font-weight:800;font-stretch:85%;font-size:1.8rem}
+.cols{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.box{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--accent);padding:1.25rem 1.4rem;border-radius:4px}
+.box h3{margin:0 0 .4rem;font-size:1.25rem}
+.box p{margin:0 0 .5rem;color:var(--muted)}
+.box p:last-child{margin:0}
+.prow{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.prow:last-child{border-bottom:0}
+.prow strong{white-space:nowrap}
+.empty{color:var(--muted);margin:0}
+label{display:block;font-weight:700;margin:0 0 .25rem;font-size:.95rem}
+input,select,textarea{font:inherit;width:100%;padding:.65rem;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);min-width:0}
+.form{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}
+.form .full{grid-column:1/-1}
+.mp{font-size:1.6rem;font-weight:900;letter-spacing:.04em;margin:.25rem 0 .75rem}
+ol.steps{margin:.75rem 0 0;padding-left:1.25rem;color:var(--muted)}
+.info{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin:0}
+.info dt{font-weight:800}
+.info dd{margin:0 0 1rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:1.5rem 0 5.5rem;color:var(--muted);font-size:.95rem}
+#wa-float{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:20;background:var(--wa);color:#fff;font-weight:800;text-decoration:none;padding:.85rem 1.2rem;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+/* admin */
+#admin-btn{font:inherit;font-weight:800;padding:.5rem 1rem;border-radius:6px;border:2px solid var(--accent);background:transparent;color:var(--hero-ink);cursor:pointer;margin:0 0 1.25rem}
+#admin-root{background:var(--hero);color:var(--hero-ink)}
+.adm{padding:1.5rem 0;border-bottom:4px solid var(--accent)}
+.adm h2{color:var(--hero-ink)}
+.adm .grp{border:1px solid #2B3A55;border-radius:6px;padding:1rem;margin:0 0 1rem}
+.adm h3{margin:0 0 .75rem;font-size:1.1rem}
+.adm input,.adm select,.adm textarea{background:#0B1220;color:#F4F6F8;border-color:#2B3A55}
+.erow{display:grid;grid-template-columns:1fr 9rem auto;gap:.5rem;margin-bottom:.5rem}
+.adm button{font:inherit;font-weight:700;padding:.55rem 1rem;border-radius:6px;border:2px solid var(--accent);background:transparent;color:var(--hero-ink);cursor:pointer}
+.adm button.save{background:var(--accent);color:var(--accent-ink)}
+.adm .acts{display:flex;gap:.5rem;flex-wrap:wrap}
+.adm small{color:#AAB4C3;display:block;margin-top:.25rem}
+</style>
+</head>
+<body>
+<div id="notice" hidden></div>
+<div id="admin-root"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <button id="admin-btn" type="button" hidden>Admin dashboard</button>
+    <p class="open"><span class="dot" aria-hidden="true"></span><span id="status">Open 24 hours, every day</span></p>
+    <h1>Ruaka Auto Garage &amp; Wash Centre</h1>
+    <p class="sub">Car trouble doesn’t keep office hours. Bring your car in any time, day or night.</p>
+    <div class="strip" id="strip" role="img" aria-label="Open all 24 hours of the day"></div>
+    <div class="ticks" aria-hidden="true"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+    <div class="btns">
+      <a class="btn p" id="call-btn" href="tel:+254720218659">Call</a>
+      <a class="btn w" id="wa-btn" href="#" target="_blank" rel="noopener">WhatsApp us</a>
+      <a class="btn s" href="#book">Book online</a>
+      <a class="btn s" href="https://maps.google.com/?cid=10991909389413452419" target="_blank" rel="noopener">Directions</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>What we do</h2>
+      <div class="cols">
+        <div class="box"><h3>Garage</h3><p>Repairs and servicing for your car, with staff on site around the clock.</p></div>
+        <div class="box"><h3>Car wash</h3><p>Get your car washed whenever suits you, including late at night and early morning.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" style="padding-top:0">
+    <div class="wrap">
+      <h2>Book online</h2>
+      <div class="box">
+        <p>Choose a service and a time. Your request opens in WhatsApp, and we confirm with you there.</p>
+        <div class="form">
+          <div><label for="b-name">Your name</label><input id="b-name" autocomplete="name"></div>
+          <div><label for="b-phone">Your phone</label><input id="b-phone" type="tel" autocomplete="tel"></div>
+          <div><label for="svc">Service</label><select id="svc"></select></div>
+          <div><label for="b-car">Car (make, plate)</label><input id="b-car" placeholder="e.g. Toyota Axio KDA 123A"></div>
+          <div><label for="b-date">Date</label><input id="b-date" type="date"></div>
+          <div><label for="b-time">Time</label><input id="b-time" type="time"></div>
+          <div class="full"><label for="b-note">Notes (optional)</label><textarea id="b-note" rows="2"></textarea></div>
+          <div class="full"><a class="btn w" id="book-send" href="#" target="_blank" rel="noopener">Send booking on WhatsApp</a><p class="empty" id="book-msg" style="margin-top:.5rem"></p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <h2>Prices</h2>
+      <div class="box"><div id="price-list"></div></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <h2>Pay with M-Pesa</h2>
+      <div class="box" id="pay-box"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <h2>Find us</h2>
+      <dl class="info">
+        <div><dt>Address</dt><dd>Next to Chess Bump Drive, Limuru Rd, Ruaka</dd></div>
+        <div><dt>Hours</dt><dd>Monday to Sunday, open 24 hours</dd></div>
+        <div><dt>Phone</dt><dd><a id="phone-link" href="tel:+254720218659">+254 720 218659</a></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© Ruaka Auto Garage &amp; Wash Centre, Ruaka</div></footer>
+<a id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+<!-- TO CHANGE PRICES, M-PESA OR WHATSAPP NUMBER: edit the JSON in the cfg script below.
+Example: {"notice":"","wa":"254720218659","mpesa":{"type":"till","number":"123456","account":""},"prices":[{"item":"Basic wash","price":"KSh 500"}]} -->
+<script type="application/json" id="cfg">{}</script>
+
+<script>
+(function(){
+  var NAME='Ruaka Auto Garage & Wash Centre';
+  var D={phone:'+254 720 218659',wa:'254720218659',notice:'',mpesa:{type:'till',number:'',account:''},prices:[],services:['Car wash','Garage / repair','Servicing','Not sure yet']};
+  var cfg={};
+  try{cfg=JSON.parse(document.getElementById('cfg').textContent)||{};}catch(e){}
+  cfg=Object.assign({},D,cfg);cfg.mpesa=Object.assign({},D.mpesa,cfg.mpesa||{});
+  function $(id){return document.getElementById(id);}
+  function el(t,c,txt){var n=document.createElement(t);if(c)n.className=c;if(txt!=null)n.textContent=txt;return n;}
+  function digits(s){return String(s||'').replace(/[^\d]/g,'');}
+  function normWa(s){var d=digits(s);if(d.charAt(0)==='0')d='254'+d.slice(1);return d;}
+
+  /* 24-hour strip */
+  var h=-1;
+  try{h=parseInt(new Intl.DateTimeFormat('en-GB',{hour:'2-digit',hour12:false,timeZone:'Africa/Nairobi'}).format(new Date()),10)%24;}catch(e){}
+  for(var i=0;i<24;i++){var s=document.createElement('span');if(i===h){s.className='now';s.title='Now';}$('strip').appendChild(s);}
+  if(h>=0)$('status').textContent='Open now, and every hour of the day';
+
+  /* render from config */
+  function waUrl(text){return 'https://wa.me/'+digits(cfg.wa)+(text?'?text='+encodeURIComponent(text):'');}
+  function renderLinks(){
+    var tel='tel:+'+digits(cfg.phone);
+    $('call-btn').href=tel;$('call-btn').textContent='Call '+cfg.phone;
+    $('phone-link').href=tel;$('phone-link').textContent=cfg.phone;
+    var hello='Hello '+NAME+', ';
+    $('wa-btn').href=waUrl(hello+'I have a question.');
+    $('wa-float').href=waUrl(hello+'I have a question.');
+  }
+  function renderNotice(){var n=$('notice');n.textContent=cfg.notice||'';n.hidden=!cfg.notice;}
+  function renderPrices(){
+    var l=$('price-list');l.textContent='';
+    if(!cfg.prices.length){l.appendChild(el('p','empty','Prices coming soon. Call or WhatsApp for a quote.'));return;}
+    cfg.prices.forEach(function(r){var row=el('div','prow');row.appendChild(el('span','',r.item));row.appendChild(el('strong','',r.price));l.appendChild(row);});
+  }
+  function renderServices(){
+    var sel=$('svc');sel.textContent='';
+    cfg.services.forEach(function(x){var o=el('option','',x);o.value=x;sel.appendChild(o);});
+    updateBook();
+  }
+  function renderPay(){
+    var b=$('pay-box');b.textContent='';var m=cfg.mpesa;
+    if(!m.number){b.appendChild(el('p','empty','M-Pesa payment details coming soon. Ask us on WhatsApp or pay on the spot.'));return;}
+    var paybill=m.type==='paybill';
+    b.appendChild(el('p','',paybill?'Pay Bill number':'Buy Goods till number'));
+    b.appendChild(el('div','mp',m.number));
+    if(paybill&&m.account){b.appendChild(el('p','','Account number: '+m.account));}
+    var cp=el('button','btn p','Copy number');cp.type='button';
+    cp.onclick=function(){try{navigator.clipboard.writeText(m.number).then(function(){cp.textContent='Copied';});}catch(e){cp.textContent=m.number;}};
+    b.appendChild(cp);
+    var ol=el('ol','steps');
+    var st=['Open M-Pesa on your phone and choose Lipa na M-Pesa.',paybill?'Choose Pay Bill and enter '+m.number+(m.account?', account '+m.account:'')+'.':'Choose Buy Goods and Services and enter till '+m.number+'.','Enter the amount, then your M-Pesa PIN.','Show the confirmation message to our team.'];
+    st.forEach(function(t){ol.appendChild(el('li','',t));});
+    b.appendChild(ol);
+  }
+
+  /* booking */
+  var today=new Date().toISOString().slice(0,10);$('b-date').min=today;
+  function bookText(){
+    var v=function(i){return $(i).value.trim();};
+    var t='Hello '+NAME+', I would like to book.\nService: '+$('svc').value+'\nDate: '+v('b-date')+(v('b-time')?' at '+v('b-time'):'')+'\nName: '+v('b-name');
+    if(v('b-phone'))t+='\nPhone: '+v('b-phone');
+    if(v('b-car'))t+='\nCar: '+v('b-car');
+    if(v('b-note'))t+='\nNotes: '+v('b-note');
+    return t;
+  }
+  function updateBook(){$('book-send').href=waUrl(bookText());}
+  ['b-name','b-phone','svc','b-car','b-date','b-time','b-note'].forEach(function(i){$(i).addEventListener('input',updateBook);$(i).addEventListener('change',updateBook);});
+  $('book-send').addEventListener('click',function(e){
+    if(!$('b-name').value.trim()||!$('b-date').value){e.preventDefault();$('book-msg').textContent='Please add your name and a date.';return;}
+    $('book-msg').textContent='';updateBook();
+  });
+
+  /* admin dashboard */
+  function buildHtml(){
+    var c=document.documentElement.cloneNode(true);
+    ['strip','price-list','pay-box','svc','admin-root'].forEach(function(i){c.querySelector('#'+i).textContent='';});
+    var n=c.querySelector('#notice');n.textContent='';n.hidden=true;
+    c.querySelector('#status').textContent='Open 24 hours, every day';
+    c.querySelector('#admin-btn').hidden=true;
+    c.querySelector('#cfg').textContent=JSON.stringify(cfg).replace(/</g,'\\u003c');
+    return '<!DOCTYPE html>\n'+c.outerHTML;
+  }
+  function openAdmin(artifact){
+    var root=$('admin-root');root.textContent='';$('admin-btn').hidden=true;
+    var wrap=el('div','wrap adm');wrap.appendChild(el('h2','','Admin dashboard'));
+    function grp(title){var g=el('div','grp');g.appendChild(el('h3','',title));wrap.appendChild(g);return g;}
+    function field(g,label,node,hint){var d=el('div');d.style.marginBottom='.75rem';var l=el('label','',label);d.appendChild(l);d.appendChild(node);if(hint)d.appendChild(el('small','',hint));g.appendChild(d);}
+    function inp(v,ph){var i=el('input');i.value=v||'';if(ph)i.placeholder=ph;return i;}
+
+    var g1=grp('Contact and notice');
+    var fPhone=inp(cfg.phone,'+254 7XX XXX XXX'), fWa=inp(cfg.wa,'2547XXXXXXXX'), fNote=inp(cfg.notice,'e.g. Closed for the car wash on Sunday 6am-8am');
+    field(g1,'Phone shown on the page',fPhone);
+    field(g1,'WhatsApp number',fWa,'Numbers starting with 0 are changed to 254 automatically. Bookings and chats go here.');
+    field(g1,'Notice banner (optional)',fNote,'Leave empty to hide the banner.');
+
+    var g2=grp('Prices');var rows=el('div');g2.appendChild(rows);
+    function addRow(it,pr){var r=el('div','erow'),a=inp(it,'Service'),b=inp(pr,'e.g. KSh 500'),x=el('button','','Remove');x.type='button';x.onclick=function(){r.remove();};r.appendChild(a);r.appendChild(b);r.appendChild(x);rows.appendChild(r);}
+    cfg.prices.forEach(function(p){addRow(p.item,p.price);});if(!cfg.prices.length)addRow('','');
+    var add=el('button','','Add a price');add.type='button';add.onclick=function(){addRow('','');};g2.appendChild(add);
+
+    var g3=grp('M-Pesa');
+    var fType=el('select');[['till','Buy Goods (Till number)'],['paybill','Pay Bill']].forEach(function(o){var op=el('option','',o[1]);op.value=o[0];fType.appendChild(op);});fType.value=cfg.mpesa.type;
+    var fNum=inp(cfg.mpesa.number,'Till or Paybill number'), fAcc=inp(cfg.mpesa.account,'Account number (Pay Bill only)');
+    field(g3,'Payment type',fType);field(g3,'Number',fNum,'Customers see this number and the steps to pay. Leave empty to hide M-Pesa.');field(g3,'Account (Pay Bill)',fAcc);
+
+    var g4=grp('Booking services');
+    var fSvc=el('textarea');fSvc.rows=5;fSvc.value=cfg.services.join('\n');
+    field(g4,'Services customers can pick (one per line)',fSvc);
+
+    var msg=el('p','','');var acts=el('div','acts');
+    var save=el('button','save','Save and publish'),cancel=el('button','','Cancel');save.type=cancel.type='button';
+    cancel.onclick=function(){root.textContent='';$('admin-btn').hidden=false;};
+    save.onclick=function(){
+      var pr=[];rows.querySelectorAll('.erow').forEach(function(r){var v=r.querySelectorAll('input'),it=v[0].value.trim();if(it)pr.push({item:it,price:v[1].value.trim()||'Call for price'});});
+      var sv=fSvc.value.split('\n').map(function(x){return x.trim();}).filter(Boolean);
+      var wa=normWa(fWa.value);
+      if(!wa){msg.textContent='Please enter a WhatsApp number.';return;}
+      cfg={phone:fPhone.value.trim()||D.phone,wa:wa,notice:fNote.value.trim(),mpesa:{type:fType.value,number:fNum.value.trim(),account:fAcc.value.trim()},prices:pr,services:sv.length?sv:D.services};
+      msg.textContent='Saving…';
+      artifact.publish(buildHtml()).catch(function(e){msg.textContent='Could not save: '+(e&&e.message?e.message:'try again.');});
+    };
+    acts.appendChild(save);acts.appendChild(cancel);wrap.appendChild(acts);wrap.appendChild(msg);root.appendChild(wrap);
+    root.scrollIntoView();
+  }
+
+  renderLinks();renderNotice();renderPrices();renderPay();renderServices();
+
+  if(window.claude&&claude.use){
+    Promise.all([claude.use('user'),claude.use('artifact')]).then(function(r){
+      var user=r[0],artifact=r[1];if(!user||!artifact)return;
+      Promise.resolve(user.canEdit()).then(function(ok){
+        if(!ok)return;
+        $('admin-btn').hidden=false;$('admin-btn').onclick=function(){openAdmin(artifact);};
+      });
+    }).catch(function(){});
+  }
+})();
+</script>
+</body>
+</html>
